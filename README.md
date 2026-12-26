@@ -90,3 +90,9 @@ where u.email = 'you@example.org';
 
 Admins can create events and add per-event organizers/viewers from the
 console's Team tab.
+
+## Credits and license
+
+Mosaic is a team project, built by Azat Kooman together with a group of students. See everyone who [contributed](https://github.com/azatkooman/mosaic/graphs/contributors).
+
+It is open source under the [MIT License](LICENSE).
